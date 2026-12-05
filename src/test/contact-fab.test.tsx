@@ -4,14 +4,20 @@ import { describe, expect, it } from "vitest";
 import { ContactFab } from "@/components/site/ContactFab";
 import { contact, mailHrefFilled } from "@/lib/site";
 
-// The floating mail button goes straight to the visitor's mail app with the enquiry
-// template already typed in, and never shows the address on the page.
+// The floating mail button opens a compact card showing the email address, an opening note,
+// and links pre-filled with the enquiry template so visitors can write with key project details.
 describe("Floating mail button", () => {
-  it("is a direct mail link carrying the subject and the enquiry template", () => {
+  it("opens a card showing the email address, opening note, and pre-filled enquiry link", () => {
     render(<ContactFab />);
 
-    const link = screen.getByRole("link", { name: "Email us" });
-    expect(link.getAttribute("href")).toBe(mailHrefFilled);
+    fireEvent.click(screen.getByRole("button", { name: "Email us" }));
+
+    const card = screen.getByRole("dialog", { name: "Email us" });
+    expect(card.textContent).toContain(contact.email);
+    expect(card.textContent).toContain("Planning your next pour?");
+
+    const writeLink = screen.getByRole("link", { name: /Write to us/i });
+    expect(writeLink.getAttribute("href")).toBe(mailHrefFilled);
     expect(mailHrefFilled).toContain("mailto:sales@shreeramarmc.com");
     expect(mailHrefFilled).toContain("subject=Enquiry%20-%20Shree%20Rama%20Ready%20Mix%20Concrete");
     // The enquiry template asks for the details the plant needs to quote.
@@ -28,7 +34,7 @@ describe("Floating mail button", () => {
     }
   });
 
-  it("does not print the email address on the page", () => {
+  it("does not print the email address on the page before the mail card is opened", () => {
     render(<ContactFab />);
     expect(document.body.textContent).not.toContain("sales@shreeramarmc.com");
   });

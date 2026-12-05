@@ -244,6 +244,7 @@ body { font-family: var(--font-sans); }
 @utility icon-chip { display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: .5rem; border: 1px solid var(--border); transition: background-color .2s, color .2s, border-color .2s; &:focus-visible { outline: 2px solid var(--ring); outline-offset: 2px; } }
 @utility icon-chip-call { background: var(--card); color: var(--primary); &:hover { background: var(--primary); color: var(--primary-foreground); border-color: var(--primary); } }
 @utility icon-chip-wa { background: color-mix(in oklab, var(--whatsapp) 10%, var(--card)); color: color-mix(in oklab, var(--whatsapp) 80%, black); border-color: color-mix(in oklab, var(--whatsapp) 30%, transparent); &:hover { background: var(--whatsapp); color: var(--whatsapp-foreground); } }
+@utility icon-chip-mail { background: var(--card); border-color: color-mix(in oklab, var(--accent) 35%, var(--border)); }
 @utility icon-chip-dark { background: transparent; color: inherit; border-color: color-mix(in oklab, currentColor 30%, transparent); &:hover { background: color-mix(in oklab, currentColor 12%, transparent); } }
 @utility btn-whatsapp { background: var(--whatsapp); color: var(--whatsapp-foreground); &:hover { background: color-mix(in oklab, var(--whatsapp) 85%, black); } & svg { transform: none; transition: none; } }
 
