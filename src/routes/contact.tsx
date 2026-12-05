@@ -7,12 +7,13 @@ import { WhatsAppMark } from "@/components/site/WhatsAppMark";
 import { contact, listDetail, locationUrl, mailHref, mixDesign, mixDesignDetail, mixGrades, pageHead, siteUrl, supplyTerms, supplyTermsDetail, waHref } from "@/lib/site";
 import { PhoneRow } from "@/components/site/PhoneRow";
 import { BusinessCard } from "@/components/site/BusinessCard";
+import { CompanyProfile } from "@/components/site/CompanyProfile";
 
 export const Route = createFileRoute("/contact")({
   staticData: { sitemap: true },
   head: () => pageHead(
     "Contact Us",
-    "Contact Shree Rama Ready Mix Concrete for quotes, grade advice and delivery scheduling. Call, WhatsApp, email, view our business card or find our Mahabubnagar District plant on Google Maps.",
+    "Contact Shree Rama Ready Mix Concrete for quotes, grade advice and delivery scheduling. View, download or share our company profile PDF and business card, or find our Mahabubnagar District plant.",
     "/contact",
     {
       image: {
@@ -48,7 +49,10 @@ function Contact() {
           <Eyebrow>Talk to us</Eyebrow>
           <h2 className="mt-4 text-2xl font-bold leading-snug tracking-tight text-primary md:text-3xl">Call or write to our sales team.</h2>
           <p className="mt-3 max-w-md text-sm leading-relaxed text-muted-foreground md:text-base">Call or WhatsApp either number, or tap the email address to write to us. We reply with a quote, grade advice or a delivery time.</p>
-          <BusinessCard />
+          <div className="flex flex-wrap items-center gap-x-6">
+            <BusinessCard />
+            <CompanyProfile />
+          </div>
         </div>
         <dl className="divide-y divide-border border-y border-border">
           <div className="grid gap-2 py-5 sm:grid-cols-[10rem_1fr] sm:gap-4">
