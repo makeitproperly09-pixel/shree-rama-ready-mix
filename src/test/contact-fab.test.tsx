@@ -42,4 +42,10 @@ describe("Floating mail button", () => {
     expect(card.textContent).toContain(contact.phones[0]);
     expect(card.textContent).toContain(contact.phones[1]);
   });
+
+  it("places the mail button after the WhatsApp button", () => {
+    const { container } = render(<ContactFab />);
+    const labels = Array.from(container.querySelectorAll(".fab")).map((el) => el.getAttribute("aria-label"));
+    expect(labels).toEqual(["Call us", "WhatsApp us", "Email us"]);
+  });
 });

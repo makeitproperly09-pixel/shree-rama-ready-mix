@@ -63,15 +63,6 @@ export function ContactFab() {
       <button type="button" onClick={() => toggle("call")} aria-expanded={open === "call"} aria-label="Call us" title="Call now" className="fab fab-call">
         <Phone className="size-6 shrink-0" strokeWidth={2.25} />
       </button>
-      <a
-        href={mailHrefFilled}
-        onClick={() => setOpen(null)}
-        aria-label="Email us"
-        title={mailSubject}
-        className="fab fab-mail"
-      >
-        <MailMark className="size-7.5 shrink-0" />
-      </a>
       <button
         type="button"
         onClick={() => toggle("wa")}
@@ -82,6 +73,15 @@ export function ContactFab() {
       >
         <WhatsAppMark className="size-6 shrink-0" />
       </button>
+      <a
+        href={mailHrefFilled}
+        onClick={() => setOpen(null)}
+        aria-label="Email us"
+        title={mailSubject}
+        className="fab fab-mail"
+      >
+        <MailMark className="size-7.5 shrink-0" />
+      </a>
     </div>
   );
 }
