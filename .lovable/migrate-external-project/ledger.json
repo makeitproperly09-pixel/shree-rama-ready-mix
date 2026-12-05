@@ -1,0 +1,107 @@
+[
+  {
+    "capability": "code (6 pages, shared layout, styles, tests, metadata)",
+    "source": "github: sawahab077-byte/shree-rama-ready-mix",
+    "outcome": "migrate: copy byte-for-byte",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "images, logos, and public assets (src/assets, public)",
+    "source": "github: sawahab077-byte/shree-rama-ready-mix",
+    "outcome": "migrate: copy byte-for-byte",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "schema",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "records",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "auth identities",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "authorization",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "external providers (Google Fonts, Google Maps links, phone/email/WhatsApp links)",
+    "source": "github: sawahab077-byte/shree-rama-ready-mix",
+    "outcome": "preserve",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "public endpoints (/sitemap.xml, /robots.txt)",
+    "source": "src/routes/sitemap[.]xml.ts, public/robots.txt",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "callbacks",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "webhooks",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "schedules",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "secrets",
+    "source": "none detected",
+    "outcome": "absent",
+    "status": "verified",
+    "next_action": "none"
+  },
+  {
+    "capability": "cutover",
+    "source": "-",
+    "outcome": "user publishes when ready",
+    "status": "pending",
+    "next_action": "publish"
+  },
+  {
+    "capability": "verification",
+    "source": "-",
+    "outcome": "build, test suite, and live Playwright check",
+    "status": "verified",
+    "next_action": "none"
+  }
+]
